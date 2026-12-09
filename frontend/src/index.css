@@ -1,0 +1,42 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@layer base {
+  :root {
+    --temple-ivory: #FFFDF8;
+    --temple-sand: #F7EFE0;
+    --temple-saffron: #D97706;
+    --temple-gold: #C8962E;
+    --temple-maroon: #6B1D2F;
+    --temple-maroon-dark: #4A121F;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', 'Noto Sans Malayalam', system-ui, sans-serif;
+    background-color: var(--temple-ivory);
+    color: #1F2937;
+  }
+
+  h1, h2, .font-display {
+    font-family: 'Cormorant Garamond', 'Noto Sans Malayalam', Georgia, serif;
+  }
+}
+
+.temple-border-pattern {
+  background-image: repeating-linear-gradient(
+    90deg,
+    #6B1D2F 0px,
+    #6B1D2F 14px,
+    #C8962E 14px,
+    #C8962E 20px,
+    #D97706 20px,
+    #D97706 26px,
+    #C8962E 26px,
+    #C8962E 32px
+  );
+}
+
+.leaflet-container {
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  z-index: 1;
+}
